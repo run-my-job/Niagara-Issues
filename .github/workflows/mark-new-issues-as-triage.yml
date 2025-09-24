@@ -5,7 +5,7 @@ on:
       - opened
 jobs:
   label_issue:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     name: Label issue
     steps:
       #      - name: Simple Issue Labeler
